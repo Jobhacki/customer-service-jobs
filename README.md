@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>18,367</h3><sub>open customer service and support jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-28</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>18,359</h3><sub>open customer service and support jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-28</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-28 16:17 UTC</sub>
+<sub>Snapshot 2026-11-28 20:17 UTC</sub>
 
 </div>
 
@@ -50,14 +50,15 @@ Explore customer service, support, and customer success roles in this fresh slic
 
 ## Open jobs
 
-**18,367 open customer service and support jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-28 16:17 UTC.** Apply links go to the employer's career page or hiring system.
+**18,359 open customer service and support jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-28 20:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Customer Service Representative | circlek | Store 2722334 Apopka FL |  | 2026-11-28 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-2722334-Apopka-FL/Customer-Service-Representative_R639510-1) |
-| Customer Service Representative | circlek | Store 4705236 Coshocton OH |  | 2026-11-28 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-4705236-Coshocton-OH/Customer-Service-Representative_R639511-1) |
-| Customer Service Representative | circlek | Store 2743116 McMurray PA |  | 2026-11-28 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-2743116-McMurray-PA/Customer-Service-Representative_R639512-1) |
+| Customer Service Representative | circlek | Store 4707241 Durham NH |  | 2026-11-28 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-4707241-Durham-NH/Customer-Service-Representative_R639520-1) |
+| Customer Service Representative | circlek | Store 4707241 Durham NH |  | 2026-11-28 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-4707241-Durham-NH/Customer-Service-Representative_R639519-1) |
+| Customer Service Representative | circlek | Store 2709841 Monument CO |  | 2026-11-28 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-2709841-Monument-CO/Customer-Service-Representative_R639523-1) |
+| Remote Customer Support Representative | Jobs for Humanity | New York, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134159) |
 | Court Assets Customer Service Representative | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119536) |
 | Customer Service Representative | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119601) |
 | Customer Service Rep (2176) | Domino's | Shaker Heights, OH, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164098579) |
@@ -69,7 +70,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Customer Service Representative I, Truck Safety | Commonwealth of Massachusetts | Quincy, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007YB&lang=en) |
 | Email Support Representative | Jobs for Humanity | Fawn Grove, PA, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164096319) |
 | Copy of Email Support Representative | Jobs for Humanity | Burlington, VT, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164097629) |
-| Copy of Copy of Email Support Representative | Jobs for Humanity | Salt Lake City, UT, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164097669) |
 | Customer Success Manager (CSM) | remarcable-inc | Omaha, NE Onsite | $75k-95k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/remarcable-inc/fe2410df-ce70-4285-85af-c63773b67479) |
 | Customer Service Representative | AlphabeInsightInc | Chicago, IL, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164091599) |
 | Call Center Agent | AlphabeInsightInc | Oklahoma City, OK, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164091749) |
@@ -79,7 +79,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Customer Service Representative | towerloan | Brookhaven MS |  | 2026-11-27 | [Apply](https://towerloan.wd12.myworkdayjobs.com/en-US/tower_loan_careers/job/Brookhaven-MS/Customer-Service-Representative_JR2455) |
 | Seasonal Retail Customer Service - Bunker Hill Rack | Nordstrom | Houston, TX |  | 2026-11-27 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Houston-TX/Seasonal-Retail-Customer-Service---Bunker-Hill-Rack_R-901146) |
 | Seasonal Retail Customer Service - Sugarhouse Rack | Nordstrom | Salt Lake City, UT |  | 2026-11-27 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Salt-Lake-City-UT/Seasonal-Retail-Customer-Service---Sugarhouse-Rack_R-901169-1) |
-| Tier 2 - Support Specialist | odaseva | New York | $90k-100k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/odaseva/c5000e43-e769-4c1c-b1e0-f4bb1cb2a076) |
 | Customer Service Advocate III | ourhrconnect | Columbia, South Carolina |  | 2026-11-27 | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/en-US/scblues/job/Columbia-South-Carolina/Customer-Service-Advocate-III_R1053034) |
 | Customer Service Associate | basspro | Garner, NC |  | 2026-11-27 | [Apply](https://basspro.wd1.myworkdayjobs.com/en-US/careers/job/Garner-NC/Customer-Service-Associate_R273472) |
 | Customer Service Representative, Accident & Health- Franklin, TN. | CVS Health | TN - Franklin |  | 2026-11-27 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TN---Franklin/Customer-Service-Representative--Accident-and-Health-Franklin--TN_R1022697) |
@@ -94,11 +93,13 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Customer Support Agent - Orders Team | autods | Remote |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/autods/jobs/5495191008) |
 | Customer Support Agent - Billing Team | autods | Remote |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/autods/jobs/5495210008) |
 | Senior Technical Support Specialist | spscommerce | 2 Locations |  | 2026-11-26 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/en-US/sps/job/United-States-Remote/Senior-Technical-Support-Specialist_R-001496-1) |
+| Member Services Agent | ADP employer eac49f24 | Natchitoches, LA, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eac49f24-652e-43a1-b2e9-5c0a30cfdc4a&ccId=19000101_000001&jobId=639007&lang=en_US&source=CC2) |
 | Seasonal & Regular Customer Service or Retail Sales Floor Support - Midtown Mal... | Nordstrom | Anchorage, AK |  | 2026-11-26 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Anchorage-AK/Seasonal---Regular-Customer-Service-or-Retail-Sales-Floor-Support---Midtown-Mall-Rack_R-901099) |
 | Customer Success Manager | accenture |  |  | 2026-11-26 | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/New-York-One-Manhattan-West-Corp/Customer-Success-Manager_R00374989-1) |
 | Order Support Specialist III | abbott | United States - Illinois - Abbott Park |  | 2026-11-26 | [Apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Abbott-Park/Order-Support-Specialist-III_31168344-1) |
 | Customer Service Representative - Insurance | ace | Coppell, TX, Remote |  | 2026-11-26 | [Apply](https://ace.wd5.myworkdayjobs.com/en-US/careers/job/Coppell-TX-Remote/Customer-Service-Representative---Insurance_JR202640649) |
 | Customer Service Support Representative - Lab (Remote) | Labcorp | 2 Locations |  | 2026-11-26 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/USA---OH---Wheelersburg---8991-Ohio-River-Road/Customer-Service-Support-Representative---Lab--Remote-_2641508) |
+| Customer Service Representative-Onsite Montgomery, AL | Edfinancial Services LLC | Montgomery, AL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693917) |
 | Veterinary Client Service Representative - Part-Time Weekends | MedVet | Canal Winchester, OH, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/medvet/job/oU39Bfwr) |
 | Customer Success Manager | MODERNCONTROLS LLC. | New Castle, DE |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693006) |
 | Client Success Manager | WeCare tlc | Altamonte Springs, FL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693708) |
@@ -114,17 +115,14 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Store Customer Service Specialist | Sherwin-Williams | Sulphur, LA, United States |  | 2026-11-25 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630078) |
 | Client Success Specialist III | Oracle | Kansas City, MO, United States |  | 2026-11-25 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351563) |
 | Senior Customer Service Specialist | Oracle | Kansas City, KS, United States |  | 2026-11-25 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345595) |
-| Customer Success Manager 1 | SmartFinancial | Newport Beach, California, US |  | 2026-11-25 | [Apply](https://apply.workable.com/j/C6964B0232) |
 | Client Services Coordinator | Community Medical Services | Kingman, AZ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4630447) |
 | Client Services Coordinator | Community Medical Services | Denver, CO |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692660) |
 | Front Desk Client Services Coordinator | Community Medical Services | Phoenix, AZ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690251) |
 | Customer Service Representative / Full-Time/ | Heritage Health | Coeur d'Alene, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684372) |
 | Customer Service Representative Supervisor/ Full-Time/ | Heritage Health | Coeur d'Alene, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684369) |
+| Call Center Agent | ppcentralcoast | Thousand Oaks, CA |  | 2026-11-25 | [Apply](https://jobs.lever.co/ppcentralcoast/235bec3f-3191-4fb7-951f-8b77768f4d6b) |
 | Manager, Customer Success | Reveal | Chicago, IL, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/reveal/job/oz48Afw5) |
 | Senior Client Account Manager, Large Customer Sales (Financial Services) | Reddit | New York City, NY |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8411910) |
-| Part-time Customer Service Representative | momsmeals | Des Moines, IA |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/84584dd1-95d1-441e-9e74-8b9304086d3f) |
-| Part-time Bilingual Customer Service Representative | momsmeals | Des Moines, IA |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/390593b7-98b9-4b5f-b45d-f9cdde097273) |
-| Customer Service Representative | momsmeals | Des Moines, IA |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/f3e1b799-655e-405f-8a3e-eef4200a5b0f) |
 | Customer Service Coordinator | Bridgetower OPCO | FENTON, MO |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687345) |
 | Sr. Customer Success Manager - East | Smartsheet | -REMOTE, USA- |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/smartsheet/jobs/8418213) |
 | Customer Success Manager, Scale | Samsara | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX |  | 2026-11-25 | [Apply](https://www.samsara.com/company/careers/roles/8415782?gh_jid=8415782) |
@@ -169,19 +167,22 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Customer Support Associate | padlet | San Francisco | $85k-120k/yr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/padlet/924617b0-fdcc-4bf0-bbb5-a728ad1a78f6) |
 | Enterprise Customer Success Manager | kombo | New York Office |  | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/Kombo/9b546b1a-4fb0-44e7-950d-32bd5c1c7ad1) |
 | Customer Service Associate - Group Insurance | accenture |  |  | 2026-11-25 | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/San-Antonio-10931-Laureate-Drive-OPS/Customer-Service-Associate---Group-Insurance_R00374694) |
+| Customer Technical Support Specialist | Johnson Health Tech Companies | Vancouver, WA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692516) |
+| Contact Center Agent | Alabama ONE Credit Union | Tuscaloosa, AL |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689577) |
+| Contact Center Agent | Alabama ONE Credit Union | Birmingham, AL |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689587) |
 | Counter Sales & Customer Service Associate - Bilingual (English & Spanish) | Painters Supply and Equipment Co. | Miami, FL |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692474) |
 | Customer Service Manager | Ebco Inc | Elgin, IL |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692422) |
 | Patient Contact Center Representative (Remote) | Mosaic Pharmacy Services LLC | Sterling, VA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691145) |
 | User Support Specialist (Intelligence Data Discovery and Tradecraft) - TS/SCI | Xcelerate Solutions | Bethesda, MD, United States |  | 2026-11-24 | [Apply](https://jobs.jobvite.com/xceleratesolutions/job/oNO8Afw3) |
 | Customer Success Associate | Ideatek | KS |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689672) |
 | Customer Success Associate | Ideatek | Tucson, AZ |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690582) |
-| Customer Success Manager | SmartFinancial | Newport Beach, California, US |  | 2026-11-24 | [Apply](https://apply.workable.com/j/CC8D960C55) |
 | GreenDrop Customer Service Attendant | Savers / Value Village | Lorton, VA, United States |  | 2026-11-24 | [Apply](https://jobs.jobvite.com/savers/job/oYW9Bfwo) |
 | GreenDrop Customer Service Attendant | Savers / Value Village | Springfield, VA, United States |  | 2026-11-24 | [Apply](https://jobs.jobvite.com/savers/job/oCW9Bfw2) |
 | GreenDrop Customer Service Attendant | Savers / Value Village | Raleigh, NC, United States |  | 2026-11-24 | [Apply](https://jobs.jobvite.com/savers/job/o7V9Bfww) |
 | Customer Service Representative | Jones-Hamilton Co. | Maumee, OH |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690506) |
 | Customer Service Associate, FREIGHT | Zamzows Inc | Middleton, ID |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691195) |
 | Customer Service Representative | Namify | Springville, UT |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692443) |
+| Call Center Specialist- Sheridan | ADP employer e9c5e2aa | Sheridan, AR, US |  | 2026-11-24 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9c5e2aa-f39b-4ed9-9041-9b89ecaf1720&ccId=19000101_000001&jobId=585855&lang=en_US&source=CC2) |
 | Customer Service Representative | VORTEX INDUSTRIES, LLC. | Clearwater, FL |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692818) |
 | Teller / Call Center Representative / Bilingual in Spanish | Excite Credit Union | San Jose, CA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690314) |
 | Technical Support Specialist I | Sundt | Tempe, AZ, United States |  | 2026-11-24 | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11972) |
@@ -204,7 +205,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Claims Customer Service Advocate III | ourhrconnect | Columbia, South Carolina |  | 2026-11-24 | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/en-US/scblues/job/Columbia-South-Carolina/Claims-Customer-Service-Advocate-III_R1052435-1) |
 | Financial Customer Service Professional | empower | Nationwide Remote |  | 2026-11-24 | [Apply](https://empower.wd12.myworkdayjobs.com/en-US/empower/job/Nationwide-Remote/Financial-Customer-Service-Professional_R0063806) |
 | Customer Support Specialist | axalta | Greater Philadelphia |  | 2026-11-24 | [Apply](https://axalta.wd1.myworkdayjobs.com/en-US/axalta/job/Greater-Philadelphia/Customer-Support-Specialist_2026-20285) |
-| Blood Collections Staff-Customer Service | americanredcross | Cleveland, OH |  | 2026-11-24 | [Apply](https://americanredcross.wd1.myworkdayjobs.com/en-US/american_red_cross_careers/job/Cleveland-OH/Blood-Collections-Staff-Customer-Service_RC92731) |
 <!-- JOBS_TABLE_END -->
 
 <details>
