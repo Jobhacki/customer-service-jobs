@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>18,207</h3><sub>open customer service and support jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>18,194</h3><sub>open customer service and support jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 12:18 UTC</sub>
+<sub>Snapshot 2026-11-29 16:19 UTC</sub>
 
 </div>
 
@@ -50,18 +50,17 @@ Explore customer service, support, and customer success roles in this fresh slic
 
 ## Open jobs
 
-**18,207 open customer service and support jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 12:18 UTC.** Apply links go to the employer's career page or hiring system.
+**18,194 open customer service and support jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 16:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Customer Service Associate | TXB | TXB 02, McKinney, TX, US |  | 2026-11-29 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=23616845-0503-4e0b-8571-384ba630ca8a&ccId=19000101_000001&jobId=590253&lang=en_US&source=CC2) |
-| Customer Service Representative | circlek | Store 2721270 Jacksonville FL |  | 2026-11-29 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-2721270-Jacksonville-FL/Customer-Service-Representative_R639564-1) |
-| Customer Service Representative | circlek | Store 2709005 Marathon FL |  | 2026-11-29 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-2709005-Marathon-FL/Customer-Service-Representative_R639558-1) |
-| Customer Service Representative | circlek | Store 2709000 Marathon FL |  | 2026-11-29 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-2709000-Marathon-FL/Customer-Service-Representative_R639559-1) |
-| Customer Service Representative 7292 | Domino's | Klamath Falls, OR, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136789) |
-| Customer Service Rep(03956) - 352 Anderson Ave. | Domino's | Cliffside Park, NJ, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164137099) |
-| Customer Service Rep(03156) - 1990 Pat Thomas Pkwy Quincy FL | Domino's | Quincy, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164137169) |
+| Customer Service Representative | circlek | Store 4706301 Ann Arbor MI |  | 2026-11-29 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-4706301-Ann-Arbor-MI/Customer-Service-Representative_R639566-1) |
+| Customer Service Representative | circlek | Store 4706301 Ann Arbor MI |  | 2026-11-29 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-4706301-Ann-Arbor-MI/Customer-Service-Representative_R639567-1) |
+| Customer Service Representative | circlek | Store 4706301 Ann Arbor MI |  | 2026-11-29 | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Store-4706301-Ann-Arbor-MI/Customer-Service-Representative_R639568-1) |
+| Customer Service Rep (03114) - 17274 San Carlos Blvd #201 | Domino's | Fort Myers Beach, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164180057) |
+| Customer Service Rep (03154) - 537 US Highway 41 Byp N. | Domino's | Venice, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164180379) |
+| Customer Service Rep (03826) - 8539 South Tamiami Trail | Domino's | Sarasota, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164180459) |
 | Manager, Customer Support | permitflow | New York City, NY | $100k-125k/yr | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/permitflow/08d45471-0427-4024-a3e9-b65142e77bcd) |
 | Remote Customer Support Represemtative | Jobs for Humanity | Houston, Texas, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134529) |
 | Remote Customer Support Representative | Jobs for Humanity | San Diego, CA, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134659) |
@@ -81,7 +80,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Customer Service Representative | towerloan | Brookhaven MS |  | 2026-11-27 | [Apply](https://towerloan.wd12.myworkdayjobs.com/en-US/tower_loan_careers/job/Brookhaven-MS/Customer-Service-Representative_JR2455) |
 | Seasonal Retail Customer Service - Bunker Hill Rack | Nordstrom | Houston, TX |  | 2026-11-27 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Houston-TX/Seasonal-Retail-Customer-Service---Bunker-Hill-Rack_R-901146) |
 | Seasonal Retail Customer Service - Sugarhouse Rack | Nordstrom | Salt Lake City, UT |  | 2026-11-27 | [Apply](https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Salt-Lake-City-UT/Seasonal-Retail-Customer-Service---Sugarhouse-Rack_R-901169-1) |
-| Tier 2 - Support Specialist | odaseva | New York | $90k-100k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/odaseva/c5000e43-e769-4c1c-b1e0-f4bb1cb2a076) |
 | Customer Service Advocate III | ourhrconnect | Columbia, South Carolina |  | 2026-11-27 | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/en-US/scblues/job/Columbia-South-Carolina/Customer-Service-Advocate-III_R1053034) |
 | Customer Service Associate | basspro | Garner, NC |  | 2026-11-27 | [Apply](https://basspro.wd1.myworkdayjobs.com/en-US/careers/job/Garner-NC/Customer-Service-Associate_R273472) |
 | Customer Service Representative, Accident & Health- Franklin, TN. | CVS Health | TN - Franklin |  | 2026-11-27 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TN---Franklin/Customer-Service-Representative--Accident-and-Health-Franklin--TN_R1022697) |
@@ -123,11 +121,9 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Front Desk Client Services Coordinator | Community Medical Services | Phoenix, AZ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690251) |
 | Customer Service Representative / Full-Time/ | Heritage Health | Coeur d'Alene, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684372) |
 | Customer Service Representative Supervisor/ Full-Time/ | Heritage Health | Coeur d'Alene, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684369) |
+| Call Center Agent | ppcentralcoast | Thousand Oaks, CA |  | 2026-11-25 | [Apply](https://jobs.lever.co/ppcentralcoast/235bec3f-3191-4fb7-951f-8b77768f4d6b) |
 | Manager, Customer Success | Reveal | Chicago, IL, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/reveal/job/oz48Afw5) |
 | Senior Client Account Manager, Large Customer Sales (Financial Services) | Reddit | New York City, NY |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8411910) |
-| Part-time Customer Service Representative | momsmeals | Des Moines, IA |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/84584dd1-95d1-441e-9e74-8b9304086d3f) |
-| Part-time Bilingual Customer Service Representative | momsmeals | Des Moines, IA |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/390593b7-98b9-4b5f-b45d-f9cdde097273) |
-| Customer Service Representative | momsmeals | Des Moines, IA |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/f3e1b799-655e-405f-8a3e-eef4200a5b0f) |
 | Customer Service Coordinator | Bridgetower OPCO | FENTON, MO |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687345) |
 | Sr. Customer Success Manager - East | Smartsheet | -REMOTE, USA- |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/smartsheet/jobs/8418213) |
 | Customer Success Manager, Scale | Samsara | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX |  | 2026-11-25 | [Apply](https://www.samsara.com/company/careers/roles/8415782?gh_jid=8415782) |
@@ -205,6 +201,10 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Patient Care Coordinator | lakefieldveterinarygroup | Lakefield Veterinary Group - Kent, WA |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/lakefieldveterinarygroup/jobs/4522849009) |
 | Customer Support Representative-Contact Center | dhpace | Atlanta GA |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/dhpace/jobs/5494039008) |
 | Order Management Specialist I | Carlisle Companies | Wylie, Texas, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/Carlisle/3743990017077885) |
+| Emerging Enterprise Customer Success Manager | laurel | New York, NY | $140k-160k/yr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/laurel/04efbb72-0cb1-49cd-9dab-f1d52452f8b8) |
+| Senior Customer Success Manager | halo-cures | Remote - United States |  | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/halo-cures/b8b4b923-d6f9-461f-afd2-d7a9168005e0) |
+| Call Center Manager | Corserv Holdings Inc | Remote Worker - N/A |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687248) |
+| Claims Customer Service Advocate III | ourhrconnect | Columbia, South Carolina |  | 2026-11-24 | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/en-US/scblues/job/Columbia-South-Carolina/Claims-Customer-Service-Advocate-III_R1052435-1) |
 <!-- JOBS_TABLE_END -->
 
 <details>
