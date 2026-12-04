@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>15,836</h3><sub>open customer service and support jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>15,235</h3><sub>open customer service and support jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 12:20 UTC</sub>
+<sub>Snapshot 2026-12-04 16:18 UTC</sub>
 
 </div>
 
@@ -50,28 +50,38 @@ Explore customer service, support, and customer success roles in this fresh slic
 
 ## Open jobs
 
-**15,836 open customer service and support jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 12:20 UTC.** Apply links go to the employer's career page or hiring system.
+**15,235 open customer service and support jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 16:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Product Support Representative- PSR | Linder Industrial Machinery Company | Concord, NC, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e771a93-d672-4fad-bdbd-fa750141eecb&ccId=19000101_000001&jobId=572715&lang=en_US&source=CC2) |
+| Customer Success Manager 2 - Mid Market | Ottimate | US |  | 2026-12-04 | [Apply](https://apply.workable.com/j/6E08C9C47A) |
+| Bilingual Customer Service Representative | TheWonderfulCompany | Oklahoma City, OK, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165281999) |
+| Bilingual Spanish/English Customer Service- On-Site | Sutherland | Tulsa, OK, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sutherland/744000165258088) |
+| Client Support Specialist | Sportradar | New York, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sportradar/744000165262709) |
+| Customer Service - Self Storage Manager | Public Storage | Humble, TX, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/PublicStorage/744000165241060) |
+| Customer Service - Self Storage Manager | Public Storage | Channelview, TX, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/PublicStorage/744000165242798) |
+| Customer Service Support Rep (Remote) | Munson Healthcare | Remote, Michigan, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017245046) |
+| Customer Service Rep(01588) - 12317 old halls ferry | Domino's | Blackjack, MO, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165227989) |
+| Customer Service Rep(01563) - 667 Big Bend Rd | Domino's | Manchester, MO, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165228539) |
+| Customer Service Rep(01608) - 13728 Olive Blvd | Domino's | Chesterfield, MO, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165229209) |
+| Customer Service Representative | brennan | Solon, Ohio, United States |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/brennan/jobs/5502179008) |
+| Traffic Monitoring Call Center/Surveillance/Dispatcher/Freeway/Arterial/Operator | AECOM | Bradenton, FL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165280177) |
 | Contact Center Representative | Cummins | Las Vegas, NV, United States |  | 2026-12-04 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443077) |
 | Contact Center Representative | Cummins | Portland, OR, United States |  | 2026-12-04 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2442788) |
 | Bilingual Multi-Location Customer Service Specialist (Spanish) | Sherwin-Williams | Metairie, LA, United States |  | 2026-12-04 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630639) |
 | Customer Service Associate - Automotive Finishes | Sherwin-Williams | Euclid, OH, United States |  | 2026-12-04 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630586) |
 | Customer Service Associate - Automotive Finishes | Sherwin-Williams | Gaithersburg, MD, United States |  | 2026-12-04 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630580) |
 | CLIENT SERVICES COORDINATOR, BRONX FJC | City of New York | New York City, NY, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241826) |
-| Customer Service Rep(01752) Charles CIty | Domino's | Iowa City, IA, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165172059) |
 | People Business Partner, Customer Success | harvey | San Francisco | $132k-181.5k/yr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/harvey/6656d86a-6ead-483b-9d61-599c249b22a8) |
 | People Business Partner, Customer Success | harvey | New York | $132k-181.5k/yr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/harvey/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2) |
-| Customer Service Rep(08785) - 2317 W University Dr | Domino's | Denton, TX, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165144619) |
-| Customer Service Representative | Domino's | Malvern, AR, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165144689) |
+| (US) Customer Success Manager - 8 Month Contract - West | pointclickcare | Remote, USA | $42-52.5/hr | 2026-12-03 | [Apply](https://jobs.lever.co/pointclickcare/1f323fec-afe0-434f-a479-440a5b96acb6) |
 | Customer Service Analyst | Howmet Aerospace | Waco, TX, United States |  | 2026-12-03 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117847) |
 | Customer Service Representative 1/Customer Service Representative 2/Sr Customer... | Berkshire Hathaway Energy | Glen Allen, VA, United States |  | 2026-12-03 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006161) |
 | Customer Service Representative (Florida) | Northwell Health | Jacksonville, Duval, United States |  | 2026-12-03 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205661) |
 | Customer Service Representative I | WSP | Costa Mesa, CA, United States |  | 2026-12-03 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100620) |
 | Freight Forwarding Operations and Customer Service Agent - Air Freight | DP World | Brooklyn, NY, United States |  | 2026-12-03 | [Apply](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28155) |
-| Member Services Specialist | Medical Guardian | US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/6800CB19FB) |
 | Customer Service Representative – Lead Facilitation | Holbrook Heating Inc | Jamesville |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708795) |
 | CUSTOMER SERVICE COORDINATOR | NextCar | Rockville, MD |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4332048) |
 | Call Center/Customer Service Representative | Punctual Pros | Lancaster, PA |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706912) |
@@ -81,8 +91,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Overnight Customer Service Representative | PLS | 12503 Tomball Pkwy, Houston, TX |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/plscareers/jobs/5501585008) |
 | Renewals Manager | linksquaresinc | Hybrid (Boston, MA) |  | 2026-12-03 | [Apply](https://linksquares.com/careers/open-positions/?gh_jid=4760493005) |
 | Customer Service - Self Storage Manager | Public Storage | Homestead, FL, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/PublicStorage/744000165123739) |
-| Customer Service - Self Storage Manager | Public Storage | Kendall, FL, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/PublicStorage/744000165123789) |
-| Customer Service - Self Storage Manager | Public Storage | Middletown Township, NJ, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/PublicStorage/744000165123201) |
 | Sr. Customer Success Manager, Enterprise Accounts | dialpad | Austin, US |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/dialpad/jobs/8971570002) |
 | Customer Support Specialist, B2B and Healthcare | tonal | US, Remote | $55k-65k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/tonal/8770237d-f7e9-4dfe-b45f-3acc1d5f1043) |
 | Customer Success Manager - Healthcare | tonal | Austin, TX | $60k-100k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/tonal/a790f49c-3dda-47a5-b264-11377585a4d7) |
@@ -93,9 +101,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Customer Support Team Member (New Grad) | cardless | Remote (USA) |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/cardless/306e823d-4645-49b9-87c8-fedb1938857f) |
 | Strategic Customer Success Manager | alertmedia | Austin, TX HQ |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/alertmedia/jobs/8969243002) |
 | Customer Success Manager, Data & AI | bonfireanalytics | New York City | $125k-150k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/bonfireanalytics/4935f02e-5608-49c0-9084-f6c4c0052f6f) |
-| Work From Home - Part-Time Member Services Representative | Aogarciaagency | Riverside, California |  | 2026-12-03 | [Apply](https://jobs.lever.co/aogarciaagency/d8ee3159-a9f2-42cb-9e09-e295e635d077) |
-| Work From Home - Part-Time Member Services Representative | Aogarciaagency | Nashua, New Hampshire |  | 2026-12-03 | [Apply](https://jobs.lever.co/aogarciaagency/605df807-fdfd-4e1c-93fa-2992a8e64340) |
-| Work From Home - Member Services Representative | Aogarciaagency | Columbia, South Carolina |  | 2026-12-03 | [Apply](https://jobs.lever.co/aogarciaagency/7df254ba-6cd1-49a4-9e45-6cae8928e0c9) |
 | Customer Success Manager - East Coast | strivepharmacy | Remote - East Coast |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/strivepharmacy/jobs/5316276007) |
 | Client Services Supervisor | spsnorthamerica | Austin, Texas, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/spsnorthamerica/jobs/5498989008) |
 | Accounts Payable Support Specialist - MA | prendiodbaprendiobioprocure | Burlington, MA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4531026009) |
@@ -131,7 +136,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Customer Support Specialist | wordsmith | New York |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/wordsmith/32295996-e4a7-4340-b180-9f653c244662) |
 | Premium Customer Support Manager | skelar | Global, Remote |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/SKELAR/4f6e70d0-619a-4634-b11e-404f1ae59512) |
 | Retail Customer Service General Manager | M & D Supply Incorporated | Cypress, TX |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704372) |
-| Associate Software Support Representative (Remote - US) | nextech | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/nextech/18313fab-9a03-404c-b865-db91b4c55fbc) |
 | Customer Service Representative | Howmet Aerospace | Rancho Cucamonga, CA, United States |  | 2026-12-02 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120744) |
 | Customer Service Representative | WSP | Aurora, CO, United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100415) |
 | Supervisor, Customer Service | Oracle | Kansas City, MO, United States |  | 2026-12-02 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352447) |
@@ -152,7 +156,9 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Senior Client Success Manager | patterndata | Charlotte, NC |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/patterndata/jobs/5314903007) |
 | Senior Customer Success Manager, Actimize | nice | USA - Remote |  | 2026-12-02 | [Apply](https://boards.eu.greenhouse.io/nice/jobs/5041644101?gh_jid=5041644101) |
 | Field Tech Support Specialist - Childress, TX | neweratech | Childress, TX |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/neweratech/jobs/8918084002) |
+| Sr. Call Center Specialist - Los Angeles, CA | pp-la | Downtown Los Angeles |  | 2026-12-02 | [Apply](https://jobs.lever.co/pp-la/b3476c73-3191-4650-a9db-a9be4ddefdde) |
 | Copy of Client Services Operations Support Representative I (On-site) - PART-TI... | machinifyinc | Lathrop, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/machinifyinc/jobs/4531401009) |
+| Senior Vice President, Client Success & Implementation | peoplegrove | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/peoplegrove/f77ae79a-20f6-4dc3-86dc-66177d82717c) |
 | Customer Service Representative (Dispatcher) | fortisfiresafety | Boynton Beach, FL |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fortisfiresafety/jobs/4531497009) |
 | CPC Processor Customer Support - 8860 | datavant2 | Remote - United States |  | 2026-12-02 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5480732008) |
 | Customer Onboarding Specialist | topline-pro | Brooklyn, New York |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/topline-pro/809f322f-9be8-4afc-be86-ff8c110fd1af) |
@@ -199,12 +205,6 @@ Explore customer service, support, and customer success roles in this fresh slic
 | Client Success Manager - Activation (P4444) | 8451 | Cincinnati, OH; Chicago, IL |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/8451/jobs/8960191002) |
 | Client Support Specialist | CooperSurgical | Tucson, AZ, United States |  | 2026-12-02 | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13394) |
 | Client Support Specialist | CooperSurgical | Tucson, AZ, United States |  | 2026-12-02 | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13393) |
-| Specialist, Customer Success | Pearson | United States |  | 2026-12-02 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26759) |
-| Technical Support Specialist | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164762386) |
-| Customer Service Representative | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164763224) |
-| Billing Support Specialist | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164781289) |
-| Renewals Manager | everlaw | Oakland, California, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/everlaw/jobs/4733232006) |
-| Customer Success Manager, Financial Institutions | TRM Labs | United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/trm-labs/e26ae1c3-d0fd-44ec-b43e-12e7f8852b19) |
 <!-- JOBS_TABLE_END -->
 
 <details>
